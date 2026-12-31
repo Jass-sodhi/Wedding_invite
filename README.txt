@@ -1,17 +1,15 @@
-# Jaspreet & Himanshi wedding invitation
+JASPREET & HIMANSHI | GITHUB PAGES
+Upload index.html AND the complete assets folder to the root of your GitHub repository Jass-sodhi/Wedding_invite. Enable Settings > Pages > Deploy from a branch > main > /(root).
 
-Upload **index.html** and the **assets** folder to the ROOT of a GitHub Pages repository (or upload the contents of this ZIP). Enable Pages from the main branch / root. Do not upload only index.html: it needs assets/wedding-music.mp3 and assets/cover-photo.jpg.
+Preserved: original page layout, canvas pen animation, wedding information, directions and calendar links.
+Updated: music moved to assets/wedding-song.mp3, autoplay attempt plus touch/click fallback, Safari touch navigation, WhatsApp share button, social sharing preview metadata.
 
-## What is included
-- Original Onkar canvas handwriting animation and rotating Gurmukhi ring preserved.
-- Original wedding pages, directions, calendar link, WhatsApp and SMS RSVP links.
-- Embedded music extracted to assets/wedding-music.mp3 for more reliable playback. The music loops while the tab is active. iOS Safari and other mobile browsers block unprompted sound; guests can tap the invitation or the visible music button to start it. No website can override this restriction or guarantee background audio when the tab is closed/phone is locked.
-- Touch swipe fallback for older Safari, plus CSS sizing fallbacks.
+Browser limitations: Safari and Chrome may block autoplay with sound until a guest taps. Audio may stop when a tab is suspended or the phone locks. Older browsers may render some CSS/SVG effects differently. Google Fonts and external links require internet.
 
-## Important before publishing
-- The **Submit RSVP** button has no Google Apps Script endpoint configured (SHEET_URL is empty). It shows a warning. WhatsApp and SMS links are the available RSVP options.
-- The Google Fonts stylesheet and external map/calendar/WhatsApp links require internet access.
-- Test on a real iPhone Safari and Android Chrome before sharing. Not every obsolete browser can support canvas, SVG and CSS animations identically.
-- Ensure you have permission to distribute the embedded song.
+Links to test after publishing:
+- https://maps.app.goo.gl/XsbCwKGutZkRXP8x5
+- Google Calendar invitation link
+- https://www.google.com/maps/search/?api=1&query=Antilla+Inn%2C+Gill+Road%2C+Ludhiana
+- WhatsApp sharing button: https://jass-sodhi.github.io/Wedding_invite/
 
-Music now attempts autoplay on load, with automatic tap/swipe/keyboard fallback when Safari or Chrome blocks audible autoplay.
+This version has no RSVP form or Google Sheets integration. Verify the venue links and times before distributing. Ensure you have rights to publish the embedded music.
